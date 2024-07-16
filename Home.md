@@ -4,10 +4,10 @@ Assignment 1: Blue Apron CLV
 Consider the dataset D2.3, which contains simulated transactional data inspired by the subscription meal delivery service Blue Apron (https://www.blueapron.com/). The dataset records a random sample of Blue Apron’s subscribers’ activity (∼22,400 individuals) during Jan 2019. A detailed codebook is available from the document C2.3.
 Consider the following two specifications:
 Specification 1:
-𝑦 = 𝑓(𝛽! + 𝛽" 𝑇𝑒𝑛𝑢𝑟𝑒 + 𝛽# 𝑅𝑎𝑡𝑖𝑛𝑔 + 𝛽$ 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽% 𝑈𝑟𝑏𝑎𝑛 + (𝑃𝑙𝑎𝑛 𝑚𝑒𝑛𝑢 𝑎𝑛𝑑 𝑓𝑟𝑒𝑞𝑢𝑒𝑛𝑐𝑦 𝑓𝑎𝑐𝑡𝑜𝑟𝑠))
-Specification 2:
-𝑦 = 𝑓(𝛽! + 𝛽" 𝑇𝑒𝑛𝑢𝑟𝑒 + 𝛽# 𝑅𝑎𝑡𝑖𝑛𝑔 + 𝛽$ 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽% 𝑈𝑟𝑏𝑎𝑛 + (𝑃𝑙𝑎𝑛 𝑚𝑒𝑛𝑢 𝑎𝑛𝑑 𝑓𝑟𝑒𝑞𝑢𝑒𝑛𝑐𝑦 𝑓𝑎𝑐𝑡𝑜𝑟𝑠) +
-𝛽& 𝑅𝑎𝑡𝑖𝑛𝑔 × 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽' 𝑅𝑎𝑡𝑖𝑛𝑔 × 𝑈𝑟𝑏𝑎𝑛 + 𝛽( 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 × 𝑈𝑟𝑏𝑎𝑛 + 𝛽) 𝑈𝑟𝑏𝑎𝑛 × 𝑇𝑒𝑛𝑢𝑟𝑒)
+**𝑦 = 𝑓(𝛽! + 𝛽" 𝑇𝑒𝑛𝑢𝑟𝑒 + 𝛽# 𝑅𝑎𝑡𝑖𝑛𝑔 + 𝛽$ 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽% 𝑈𝑟𝑏𝑎𝑛 + (𝑃𝑙𝑎𝑛 𝑚𝑒𝑛𝑢 𝑎𝑛𝑑 𝑓𝑟𝑒𝑞𝑢𝑒𝑛𝑐𝑦 𝑓𝑎𝑐𝑡𝑜𝑟𝑠))**
+**Specification 2:**
+**𝑦 = 𝑓(𝛽! + 𝛽" 𝑇𝑒𝑛𝑢𝑟𝑒 + 𝛽# 𝑅𝑎𝑡𝑖𝑛𝑔 + 𝛽$ 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽% 𝑈𝑟𝑏𝑎𝑛 + (𝑃𝑙𝑎𝑛 𝑚𝑒𝑛𝑢 𝑎𝑛𝑑 𝑓𝑟𝑒𝑞𝑢𝑒𝑛𝑐𝑦 𝑓𝑎𝑐𝑡𝑜𝑟𝑠) + 𝛽& 𝑅𝑎𝑡𝑖𝑛𝑔 × 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 + 𝛽' 𝑅𝑎𝑡𝑖𝑛𝑔 × 𝑈𝑟𝑏𝑎𝑛 + 𝛽( 𝑃𝑎𝑟𝑡𝑦𝑆𝑖𝑧𝑒 × 𝑈𝑟𝑏𝑎𝑛 + 𝛽) 𝑈𝑟𝑏𝑎𝑛 × 𝑇𝑒𝑛𝑢𝑟𝑒)**
+
 Using the Blue Apron data, perform the following tasks:
 
 Task 1:
